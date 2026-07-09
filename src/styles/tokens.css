@@ -1,0 +1,69 @@
+/* ===========================================================
+   Tidy — design tokens
+   Elegant & minimal · soft blush · dusty rose + lilac · plum ink
+   Light by default; dark available via [data-theme="dark"]
+   =========================================================== */
+:root {
+  /* light (default) */
+  --bg: #fcf5f4;
+  --stage: #f2e7e8;
+  --surface: #fffbfb;
+  --surface-2: #ffffff;
+  --ink: #4e3a44;
+  --ink-soft: #77606b;
+  --muted: #a08994;
+  --faint: #cdbac2;
+  --line: #f0e1e4;
+  --line-2: #f6ecee;
+  --gold: #c27e90; /* primary accent — dusty rose */
+  --gold-2: #e4b5c1;
+  --gold-tint: #f8e6eb;
+  --rose: #b49ac9; /* secondary accent — soft lilac */
+  --rose-tint: #eee6f4;
+  --keep: #83a88e;
+  --warn: #d0a45e;
+  --del: #b15570; /* berry — remove */
+  --del-tint: #f7dee6;
+
+  --shadow-sm: 0 1px 2px rgba(78, 58, 68, 0.05);
+  --shadow-md: 0 2px 6px rgba(78, 58, 68, 0.06), 0 14px 34px rgba(78, 58, 68, 0.08);
+  --shadow-lg: 0 2px 8px rgba(78, 58, 68, 0.1), 0 30px 60px -20px rgba(120, 80, 105, 0.24);
+
+  --serif: 'Didot', 'Hoefler Text', 'Cormorant Garamond', 'Playfair Display', Georgia,
+    'Times New Roman', serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', Roboto, Arial,
+    sans-serif;
+
+  --r-lg: 22px;
+  --r-md: 16px;
+  --r-sm: 12px;
+
+  --tab-h: 84px;
+  --maxw: 480px;
+
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+:root[data-theme='light'] {
+  --bg: #fcf5f4; --stage: #f2e7e8; --surface: #fffbfb; --surface-2: #ffffff;
+  --ink: #4e3a44; --ink-soft: #77606b; --muted: #a08994; --faint: #cdbac2;
+  --line: #f0e1e4; --line-2: #f6ecee;
+  --gold: #c27e90; --gold-2: #e4b5c1; --gold-tint: #f8e6eb;
+  --rose: #b49ac9; --rose-tint: #eee6f4;
+  --keep: #83a88e; --warn: #d0a45e; --del: #b15570; --del-tint: #f7dee6;
+  --shadow-sm: 0 1px 2px rgba(78, 58, 68, 0.05);
+  --shadow-md: 0 2px 6px rgba(78, 58, 68, 0.06), 0 14px 34px rgba(78, 58, 68, 0.08);
+  --shadow-lg: 0 2px 8px rgba(78, 58, 68, 0.1), 0 30px 60px -20px rgba(120, 80, 105, 0.24);
+}
+
+:root[data-theme='dark'] {
+  --bg: #211a1f; --stage: #161116; --surface: #2b2129; --surface-2: #332732;
+  --ink: #f4e8ee; --ink-soft: #d6c4ce; --muted: #b097a4; --faint: #77636f;
+  --line: #3c2f38; --line-2: #473844;
+  --gold: #dda0b0; --gold-2: #ecc4d0; --gold-tint: #3e2a32;
+  --rose: #c9b0dd; --rose-tint: #372b40;
+  --keep: #9cbfa6; --warn: #e0ba76; --del: #d97e97; --del-tint: #40272f;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.32), 0 14px 34px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 2px 8px rgba(0, 0, 0, 0.45), 0 30px 70px -20px rgba(0, 0, 0, 0.62);
+}
